@@ -4,6 +4,7 @@ mod theme;
 mod ui;
 
 use iced::widget::Svg;
+use iced::window;
 use lucide_iced::icon as lu;
 
 use app::App;
@@ -40,6 +41,14 @@ fn main() -> iced::Result {
         .title("gbtracker")
         .theme(App::theme)
         .subscription(App::subscription)
-        .window_size((1280.0, 860.0))
+        .window(window::Settings {
+            size: (1280.0, 860.0).into(),
+            #[cfg(target_os = "linux")]
+            platform_specific: window::settings::PlatformSpecific {
+                application_id: "gbtracker".into(),
+                ..Default::default()
+            },
+            ..window::Settings::default()
+        })
         .run()
 }
