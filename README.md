@@ -12,6 +12,14 @@ It reads and writes through the `git-bug` CLI, so nothing lives in a separate da
 - A Rust toolchain with edition 2024 support.
 - Network access on a clean build: `lucide-iced` downloads its icons at build time.
 
+## Install on Arch Linux
+
+With the [`[archxe]` repo](https://packages.buildwitharkye.me) enabled:
+
+```sh
+sudo pacman -S gbtracker
+```
+
 ## Run
 
 ```sh

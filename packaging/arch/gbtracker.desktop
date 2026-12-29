@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=GBTracker
+Comment=Track git-bug issues across repositories
+Comment[es]=Gestiona issues de git-bug en varios repositorios
+Exec=gbtracker
+Icon=gbtracker
+Categories=Development;ProjectManagement;
+StartupWMClass=gbtracker
+Terminal=false
